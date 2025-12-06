@@ -60,7 +60,7 @@
     "lint-staged": "^16.1.2",
     "swc-loader": "^0.2.6",
     "tailwindcss": "^4",
-    "ts-jest": "^29.4.0",
+    "ts-jest": "^29.4.6",
     "ts-node": "^10.9.2",
     "tsx": "^4.19.3",
     "typescript": "^5.8.3",
